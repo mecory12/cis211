@@ -325,7 +325,30 @@ textarea {
 .articlehero .articlehero-image {
   width: 100%;
 }
-
+/* introduction text - Kwasi */
+.introductiontext {
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr)); /* or 240px 1fr for a sidebar + content shell */
+  grid-auto-rows: min-content; /* or auto / minmax(100px, auto) */
+  gap: 1rem;
+}
+/* meta data - Kwasi */
+.meta-data {
+  grid-column: 1 / 3;
+  grid-row: 1 / 2;
+}
+.meta-data ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom:2rem;
+}
+/* content - Kwasi */
+.content { 
+  grid-column: 4 / 13;
+  grid-row: 1 / 2;
+}
+/* end of introduction text - Kwasi */
 /*End of article hero - Kwasi*/
 /* ==========================================================================
    BREAKPOINT 1: Small Phones / Large Mobile (320px – 767px)
